@@ -1,0 +1,64 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{1B1AF055-AEA8-4FE0-A014-A62E2340F0B3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PhotoTo3mf.Domain", "src\PhotoTo3mf.Domain\PhotoTo3mf.Domain.csproj", "{8A5DBB69-E8E9-4D1D-BD6E-5B685185C21E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PhotoTo3mf.Application", "src\PhotoTo3mf.Application\PhotoTo3mf.Application.csproj", "{FE8ABFD0-E636-4C1D-B139-E2D6567C7DE3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PhotoTo3mf.Infrastructure", "src\PhotoTo3mf.Infrastructure\PhotoTo3mf.Infrastructure.csproj", "{8FA7100E-DC0E-4654-AA2D-0AD1C53695E6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PhotoTo3mf.Api", "src\PhotoTo3mf.Api\PhotoTo3mf.Api.csproj", "{83660C33-5198-4188-8075-1B7724333582}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{41B8CCD7-4542-42D8-97E8-4E15407EF03F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PhotoTo3mf.Tests", "tests\PhotoTo3mf.Tests\PhotoTo3mf.Tests.csproj", "{CF0080C5-8B71-4215-91A0-D30C5606407B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PhotoTo3mf.Desktop", "src\PhotoTo3mf.Desktop\PhotoTo3mf.Desktop.csproj", "{EBDC0616-59A1-49D6-BB1B-46EDCA92DBBE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8A5DBB69-E8E9-4D1D-BD6E-5B685185C21E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8A5DBB69-E8E9-4D1D-BD6E-5B685185C21E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8A5DBB69-E8E9-4D1D-BD6E-5B685185C21E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8A5DBB69-E8E9-4D1D-BD6E-5B685185C21E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FE8ABFD0-E636-4C1D-B139-E2D6567C7DE3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE8ABFD0-E636-4C1D-B139-E2D6567C7DE3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE8ABFD0-E636-4C1D-B139-E2D6567C7DE3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE8ABFD0-E636-4C1D-B139-E2D6567C7DE3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8FA7100E-DC0E-4654-AA2D-0AD1C53695E6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8FA7100E-DC0E-4654-AA2D-0AD1C53695E6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8FA7100E-DC0E-4654-AA2D-0AD1C53695E6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8FA7100E-DC0E-4654-AA2D-0AD1C53695E6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{83660C33-5198-4188-8075-1B7724333582}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{83660C33-5198-4188-8075-1B7724333582}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{83660C33-5198-4188-8075-1B7724333582}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{83660C33-5198-4188-8075-1B7724333582}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CF0080C5-8B71-4215-91A0-D30C5606407B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF0080C5-8B71-4215-91A0-D30C5606407B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF0080C5-8B71-4215-91A0-D30C5606407B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF0080C5-8B71-4215-91A0-D30C5606407B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EBDC0616-59A1-49D6-BB1B-46EDCA92DBBE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EBDC0616-59A1-49D6-BB1B-46EDCA92DBBE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EBDC0616-59A1-49D6-BB1B-46EDCA92DBBE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EBDC0616-59A1-49D6-BB1B-46EDCA92DBBE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{8A5DBB69-E8E9-4D1D-BD6E-5B685185C21E} = {1B1AF055-AEA8-4FE0-A014-A62E2340F0B3}
+		{FE8ABFD0-E636-4C1D-B139-E2D6567C7DE3} = {1B1AF055-AEA8-4FE0-A014-A62E2340F0B3}
+		{8FA7100E-DC0E-4654-AA2D-0AD1C53695E6} = {1B1AF055-AEA8-4FE0-A014-A62E2340F0B3}
+		{83660C33-5198-4188-8075-1B7724333582} = {1B1AF055-AEA8-4FE0-A014-A62E2340F0B3}
+		{CF0080C5-8B71-4215-91A0-D30C5606407B} = {41B8CCD7-4542-42D8-97E8-4E15407EF03F}
+		{EBDC0616-59A1-49D6-BB1B-46EDCA92DBBE} = {1B1AF055-AEA8-4FE0-A014-A62E2340F0B3}
+	EndGlobalSection
+EndGlobal

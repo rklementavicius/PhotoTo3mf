@@ -1,0 +1,28 @@
+# .NET
+bin/
+obj/
+publish/
+*.user
+*.suo
+*.cache
+.vs/
+TestResults/
+
+# Node / React
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vite/
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
+
+# AI / Agent files (strictly excluded)
+AGENTS.md
+GEMINI.md
+.gemini/
+.agent/
+.agents/

@@ -1,0 +1,36 @@
+﻿<Window x:Class="PhotoTo3mf.Desktop.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:wv2="clr-namespace:Microsoft.Web.WebView2.Wpf;assembly=Microsoft.Web.WebView2.Wpf"
+        Title="PhotoTo3mf Studio — 4 Spalvų 3MF Konverteris"
+        Width="1480"
+        Height="920"
+        MinWidth="1024"
+        MinHeight="680"
+        WindowStartupLocation="CenterScreen"
+        Background="#0B0F17"
+        Icon="pack://application:,,,/Assets/app.ico">
+    <Grid Background="#0B0F17">
+        <wv2:WebView2 x:Name="StudioWebView"
+                      DefaultBackgroundColor="#0B0F17"
+                      Visibility="Collapsed" />
+
+        <!-- Clean dark splash while WebView2 + embedded API spin up (~200ms) -->
+        <StackPanel x:Name="LoadingOverlay"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Center"
+                    Orientation="Vertical">
+            <TextBlock Text="PhotoTo3mf Studio"
+                       FontSize="22"
+                       FontWeight="Bold"
+                       Foreground="#F8FAFC"
+                       HorizontalAlignment="Center" />
+            <TextBlock x:Name="StatusText"
+                       Text="Paleidžiamas 3D variklis..."
+                       Margin="0,8,0,0"
+                       FontSize="13"
+                       Foreground="#94A3B8"
+                       HorizontalAlignment="Center" />
+        </StackPanel>
+    </Grid>
+</Window>
